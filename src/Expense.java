@@ -1,9 +1,9 @@
 public class Expense {
     private double amount;
-    private String category;
+    private ExpenseCategory category;
     private String description;
 
-    public Expense(double amount, String category, String description){
+    public Expense(double amount, ExpenseCategory category, String description){
         this.amount = amount;
         this.category = category;
         this.description = description;
@@ -13,11 +13,13 @@ public class Expense {
         return amount;
     }
 
-    public String getCategory(){
+    public ExpenseCategory getCategory(){
+        
         return category;
     }
 
     public String getDescription(){
+        
         return description;
     }
 }
